@@ -1,0 +1,18 @@
+# Pin a light theme so the app looks the same whatever the visitor's browser/OS
+# dark-mode setting is (the custom CSS in app.py assumes a light background).
+[theme]
+base = "light"
+primaryColor = "#2E5BFF"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#EAEFF8"
+borderColor = "#D5DAE1"
+baseRadius = "0.6rem"
+textColor = "#14213D"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4FA"
+
+[client]
+toolbarMode = "minimal"
