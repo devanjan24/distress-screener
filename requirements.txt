@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+openpyxl
+pypdf>=4.0
+streamlit>=1.30
+yfinance>=0.2.40
+google-genai>=1.0   # AI mode (Gemini, default)
+anthropic>=0.40     # optional AI mode (Claude)
+reportlab  # tests only

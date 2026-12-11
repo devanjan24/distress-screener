@@ -1,0 +1,4 @@
+# Never commit API keys
+.streamlit/secrets.toml
+.env
+__pycache__/

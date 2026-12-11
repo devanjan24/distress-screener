@@ -1,0 +1,35 @@
+{
+  "pages": 292,
+  "mode": "rules",
+  "provider": null,
+  "flags": [
+    {
+      "category": "going_concern",
+      "label": "Going-concern doubt",
+      "severity": "high",
+      "page": 184,
+      "quote": "conditions that may cast significant doubt on the Group\u2019s ability to continue as a going concern.",
+      "why": "Trigger phrase found (rule-based; read in context)",
+      "method": "rules"
+    },
+    {
+      "category": "contingent",
+      "label": "Contingent liabilities (check size vs net worth)",
+      "severity": "review",
+      "page": 202,
+      "quote": "3.14 Provisions, contingent liabilities and contingent assets Provisions are recognised when the Company has a present obligation (legal or constructive) as a result of a past events and it is probable that an outflow of resources embodying economic benefits will be required to settle the obligation and a reliable estimate can be made of the amount of the obligation.",
+      "why": "Trigger phrase found (rule-based; read in context)",
+      "method": "rules"
+    },
+    {
+      "category": "related_party",
+      "label": "Related-party transactions (check loans/guarantees to promoter entities)",
+      "severity": "review",
+      "page": 169,
+      "quote": "(H in Crore) Particulars Carrying Value Fair Value As at March 31, 2024 As at March 31, 2023 As at April 1, 2022 As at March 31, 2024 As at March 31, 2023 As at April 1, 2022 Financial Assets Financial Assets measured at fair value through other comprehensive income (fair value measurement using Level-3) Other investments - Equity Instruments 0.65 0.65 - 0.65 0.65 - Other investments - Preference ",
+      "why": "Trigger phrase found (rule-based; read in context)",
+      "method": "rules"
+    }
+  ],
+  "dropped_unverified": 0
+}

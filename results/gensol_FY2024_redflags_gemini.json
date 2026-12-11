@@ -1,0 +1,17 @@
+{
+  "pages": 292,
+  "mode": "llm",
+  "provider": "gemini",
+  "flags": [
+    {
+      "category": "related_party",
+      "label": "Related-party transactions (check loans/guarantees to promoter entities)",
+      "severity": "medium",
+      "page": 219,
+      "quote": "Loans to related parties (refer note no. 48) 108.68 25.95 0.23",
+      "why": "Unsecured loans to related parties on a consolidated basis surged substantially to \u20b9108.68 crore in FY24 from \u20b925.95 crore in FY23, indicating significant funds extended outside the consolidated group.",
+      "method": "llm:gemini"
+    }
+  ],
+  "dropped_unverified": 0
+}

@@ -1,0 +1,17 @@
+company,screener_slug,group,pair_id,sector,default_date,default_event,source_note
+Jet Airways,JETAIRWAYS,defaulter,1,Airlines,2018-12-31,Missed principal+interest to SBI-led lenders; ICRA D on 2 Jan 2019,Business Standard / ICRA
+InterGlobe Aviation,INDIGO,control,1,Airlines,,,
+Coffee Day Enterprises,COFFEEDAY,defaulter,2,QSR / Conglomerate,2019-09-10,ICRA downgraded term loans to D after delayed Aug 2019 debt servicing,ICRA rationale 10 Sep 2019
+Jubilant FoodWorks,JUBLFOOD,control,2,QSR,,,
+Future Retail,FRETAIL,defaulter,3,Retail,2021-12-31,Missed Rs 3494 cr principal under OTR; CARE D (earlier: missed USD coupon Jul 2020 cured in grace; Fitch RD Apr 2021),CARE / S&P
+Avenue Supermarts,DMART,control,3,Retail,,,
+Cox & Kings,COXNKINGS,defaulter,4,Travel,2019-06-26,Rs 150 cr CP default; CARE/Brickwork D,Business Standard / Bloomberg
+Thomas Cook (India),THOMASCOOK,control,4,Travel,,,
+IL&FS Transportation Networks,IL&FSTRANS,defaulter,5,Roads / Infra,2018-09-28,Delay in debt servicing; Ind-Ra issuer rating to IND D,India Ratings 28 Sep 2018
+IRB Infrastructure,IRB,control,5,Roads / Infra,,,
+Reliance Communications,RCOM,defaulter,6,Telecom,2017-05-30,CARE and ICRA downgrade to D on delayed repayments (default ~2 months earlier),ICRA rationale 30 May 2017
+Bharti Airtel,BHARTIARTL,control,6,Telecom,,,
+Videocon Industries,VIDEOIND,defaulter,7,Consumer durables,2017-03-31,Dena Bank classified Rs 520 cr loan as NPA in Q4 FY17,Business Standard
+Whirlpool of India,WHIRLPOOL,control,7,Consumer durables,,,
+Sintex Industries,SINTEX,defaulter,8,Textiles,2019-06-11,Default on secured NCD interest/principal; CARE D 12 Jun 2019,CARE / Business Standard
+Vardhman Textiles,VTL,control,8,Textiles,,,
